@@ -1,0 +1,1 @@
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Universal-Script-Universal-Roblox-Catalog-Avatar-Changer-243192)](https://scriptblox.com/script/Universal-Script-Universal-Roblox-Catalog-Avatar-Changer-243192)
